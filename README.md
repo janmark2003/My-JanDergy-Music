@@ -36,7 +36,7 @@ A standalone, **100% offline** Android local audio player built with real-time d
 
 | Version | File | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| **v1.0.0** | `MyJanDergyMusic-v1.0.0.apk` | `627aa8e0470c4b09ea80c9c232c455bf08d3b40c118a31edc0a2cae4d2264993` |
+| **v1.0.0** | `MyJanDergyMusic-v1.0.0.apk` | `f0f1c7f59c48b093fa9d2d5d96e23a014f04d036394325cd8ddc425820ae1d7c` |
 
 - **Package ID**: `com.jandergy.myjandergymusic.release`
 - **Signing Certificate SHA-256**: `f210aefd4d3f1a30758074a098c48a8a99f9c1296020ba2dd02f02adf889e20e`
